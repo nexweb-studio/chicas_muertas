@@ -1,0 +1,11 @@
+{
+  "name": "chicas-muertas",
+  "version": "2.0.0",
+  "description": "Archivo documental interactivo sobre Chicas muertas, de Selva Almada (proyecto educativo).",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes http-server . -p 8080 -c-1",
+    "start:python": "python3 -m http.server 8080",
+    "check": "node --check js/app.js"
+  }
+}

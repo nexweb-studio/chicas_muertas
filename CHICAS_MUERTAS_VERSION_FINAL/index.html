@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chicas muertas · Archivo documental · Lautaro Vallejos</title>
+<meta name="author" content="Lautaro Vallejos">
+<meta name="description" content="Archivo documental interactivo sobre Chicas muertas, de Selva Almada: pizarrón de investigación, expedientes, línea de tiempo, mapa de Argentina y capítulos.">
+<meta property="og:type" content="website"><meta property="og:title" content="Chicas muertas · Archivo documental"><meta property="og:description" content="Tres historias. Un territorio. Una memoria. Proyecto documental y educativo sobre el libro de Selva Almada.">
+<meta name="theme-color" content="#080808"><meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080808'/%3E%3Cpath d='M20 20 L80 80' stroke='%239F1D32' stroke-width='8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/styles.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+</head>
+<body class="locked"><noscript><p style="padding:20px;color:#fff">Este sitio necesita JavaScript para funcionar.</p></noscript><a id="sk" href="#tablero">Saltar al pizarrón</a><div id="bar"></div>
+<header id="top"><button id="mb" aria-label="Menú">☰</button><a class="brand" href="#cover">Chicas muertas</a><span class="sp"></span><button class="hb snd" aria-pressed="false"><i class="dot"></i>Sonido desactivado</button><button class="hb lang">English</button></header>
+<nav id="menu" aria-label="Secciones"><a href="#cover">Portada</a><a href="#tablero">Pizarrón</a><a href="#expedientes">Expedientes</a><a href="#cronologia">Línea de tiempo</a><a href="#mapa">Mapa</a><a href="#contexto">Argentina, años 80</a><a href="#capitulos">Capítulos</a><a href="#objetos">Objetos simbólicos</a><a href="#investigador">Investigador</a><a href="#fuentes">Fuentes</a><a href="#cierre">Cierre</a><div class="mt"><button class="mini" id="rp" data-cl>↻ Repetir</button><button class="mini" id="pr" data-cl>Imprimir</button></div></nav>
+<div id="wm">© Lautaro Vallejos</div>
+<div id="gate"><div class="h l"></div><div class="h r"></div><p id="tw"></p></div>
+
+<header id="cover"><i id="pts"></i>
+<div><p class="mono">Archivo documental / Argentina / Década de 1980</p>
+<h1>Chicas muertas</h1>
+<p class="mono" style="color:var(--p);font-size:14px">Selva Almada · 2014</p><div class="rl"></div>
+<p class="lead">«Tres femicidios impunes en la Argentina de los años ochenta que la memoria se niega a soltar.»</p>
+<p style="margin-top:34px"><button class="btn" id="enter">Comenzar investigación</button><button class="btn ghost" id="auth">Sobre la autora</button></p></div>
+</header>
+
+<main>
+<section id="tablero"><div id="bwrap">
+<div id="wm2"></div><div id="spot"></div><div id="board"><svg id="threads"></svg><svg id="thT"></svg></div>
+<div id="ctl"><button data-z="1.2" aria-label="Acercar">＋</button><button data-z=".8" aria-label="Alejar">－</button><button id="rs">Restablecer</button><button id="tg">Ocultar hilos</button><input id="sq" type="search" placeholder="Buscar…" aria-label="Buscar en el pizarrón"><button id="lk">Unir flechas</button><button id="gd">Recorrido</button><span id="filt" style="display:contents"><button data-c="" class="act">Todos</button><button data-c="a">Andrea</button><button data-c="m">María Luisa</button><button data-c="s">Sarita</button></span></div>
+<div id="gb" role="status" aria-live="polite"><p></p><div class="gbtn"><button data-g="-1">‹ Anterior</button><button data-g="1">Siguiente ›</button><button data-g="0">Salir</button></div></div><div id="ttl"><h2>El pizarrón</h2><p class="mono">Arrastrá · Ctrl + rueda para zoom · Hilo continuo: documentado en el archivo · Hilo punteado: conexión interpretativa</p></div>
+</div></section>
+
+<section id="expedientes"><div class="sh rv"><p class="mono">Tres expedientes</p><h2>Andrea, María Luisa, Sarita.</h2><div class="rl"></div><p>Cada carpeta reúne únicamente lo que consta en el material original. Donde el archivo no dice nada, la carpeta lo dice.</p></div><div class="fol" id="fol"></div></section>
+
+<section id="cronologia"><div class="sh rv"><p class="mono">Línea de tiempo</p><h2>La línea roja.</h2><div class="rl"></div></div><div class="tlc" id="tlc"></div><div id="tlw"><div class="tlb"><button data-s="-1" aria-label="Anterior">‹</button><button data-s="1" aria-label="Siguiente">›</button></div><div id="tl"></div></div></section>
+
+<section id="mapa"><div class="sh rv"><p class="mono">Mapa</p><h2>Tres historias. Un territorio. Una memoria.</h2><div class="rl"></div><p>Tres casos ocurridos en tres provincias del interior del país durante los años ochenta. Los marcadores son aproximados: señalan el centro de cada localidad, nunca un domicilio.</p></div>
+<div class="mapw"><div id="mapc"><div id="map" aria-label="Mapa interactivo de Argentina"></div><div id="mz"><button data-z="in" aria-label="Acercar">+</button><button data-z="out" aria-label="Alejar">−</button><button class="wide" data-z="arg">Argentina</button><button class="wide" data-z="fit">Los tres casos</button></div><div id="mapnote" role="status"></div><div class="attr">© Colaboradores de OpenStreetMap</div></div><aside id="mp" aria-live="polite"></aside></div></section>
+<section id="contexto"><div class="sh rv"><p class="mono">Contexto histórico</p><h2>Argentina. Los años 80.</h2><div class="rl"></div></div>
+<div class="ctx"><div class="im" id="cim"></div><div class="tx"><p>La década en la que Selva Almada creció y en la que ocurrieron los tres femicidios que impulsaron el libro. Un país que volvía a la democracia tras siete años de dictadura, agotado por una crisis económica que terminó en hiperinflación, y que todavía intentaba elaborar la memoria de los desaparecidos.</p><div class="tabs" id="ctabs"></div><div id="cx"></div><p class="cap">Fuentes citadas en el material original: argentina.gob.ar · Wikipedia · INDEC.</p></div></div></section>
+
+<section id="capitulos"><div class="sh rv"><p class="mono">Los capítulos del libro</p><h2>Once capítulos.</h2><div class="rl"></div></div><div class="tools"><button id="pres">Modo presentación</button><span id="tmr" class="mono"></span></div><div class="chw"><div id="chn"></div><div id="st"></div></div></section>
+
+<section id="objetos"><div class="sh rv"><p class="mono">Cierre</p><h2>Cuatro objetos, una historia que no debe olvidarse.</h2><div class="rl"></div></div><div class="obs" id="obs"></div>
+<div class="fin"><p>Cuatro símbolos. Una historia que la memoria se niega a soltar.</p></div></section>
+<section id="investigador"><div class="sh rv"><p class="mono">Investigación guiada</p><h2>Convertite en investigador.</h2><div class="rl"></div><p>Cinco desafíos para recorrer el material con atención. No hay puntajes ni ranking: al final se muestra una devolución con las respuestas y sus fuentes.</p></div><div class="invw" id="inv"></div></section>
+<section id="fuentes"><div class="sh rv"><p class="mono">Fuentes y bibliografía</p><h2>De dónde sale cada dato.</h2><div class="rl"></div><ul class="fl">
+<li>Selva Almada, <i>Chicas muertas</i> (2014): la obra en la que se basa el proyecto.</li>
+<li>Fragmento del libro difundido por la Cancillería argentina (<a href="https://cfran.cancilleria.gob.ar/userfiles/almada_chicas_muertas.pdf" target="_blank" rel="noopener noreferrer">cfran.cancilleria.gob.ar</a>): fecha, edad y lugar del caso de María Luisa Quevedo.</li>
+<li><i>Chicas muertas de Selva Almada (Crónicas del horror)</i>, <i>Avances</i> n.º 29, Universidad Nacional de Córdoba, 2020 (<a href="https://revistas.unc.edu.ar/index.php/avances/article/view/28740" target="_blank" rel="noopener noreferrer">enlace</a>): localidades de los tres casos y situación judicial.</li>
+<li>Paula Klein, «Escritoras-investigadoras: <i>Chicas muertas</i> de Selva Almada y <i>Aparecida</i> de Marta Dillon», <i>Crisol</i>, Université Paris Nanterre (<a href="https://crisol.parisnanterre.fr/index.php/crisol/article/download/562/635" target="_blank" rel="noopener noreferrer">enlace</a>): fecha del caso de Andrea Danne.</li>
+<li>Artículo académico sobre <i>Chicas muertas</i> y la necroliteratura, Redalyc (<a href="https://www.redalyc.org/journal/224/22465036005/22465036005.pdf" target="_blank" rel="noopener noreferrer">enlace</a>): provincias de los tres casos.</li>
+<li>Contexto histórico: argentina.gob.ar, Wikipedia e INDEC, fuentes citadas en el material original.</li>
+<li>Imágenes: ilustrativas; no corresponden a las víctimas ni son pruebas de ningún caso.</li></ul></div></section>
+<section id="cierre"><div class="cl">
+<p class="rv">Tres historias. Tres vidas. Tres ausencias que no deberían haber sido olvidadas.</p>
+<p class="rv">Detrás de cada expediente hubo una persona, una familia, sueños y una vida que merecía ser vivida.</p>
+<p class="rv">Recordar es también una forma de hacer justicia. Investigar, preguntar y mantener viva la memoria es nuestra responsabilidad.</p>
+<p class="rv">Que sus historias no se conviertan en simples nombres. Que nunca dejemos de preguntarnos por ellas.</p>
+<p class="rv">Porque ninguna mujer debería desaparecer sin que el mundo entero la busque.</p>
+<p class="fn rv">QUE SUS NOMBRES NO SEAN OLVIDADOS</p></div></section>
+</main>
+<footer id="pie"><div class="fg">
+<div><h4>Chicas muertas</h4><p>Archivo documental interactivo basado en el libro <i>Chicas muertas</i> (2014). Reúne expedientes, cronología, mapa y capítulos para recordar a Andrea Danne, María Luisa Quevedo y Sarita Mundín.</p><p><b>Autora del libro:</b> Selva Almada.</p><p><b>Año de realización:</b> 2026.</p></div>
+<div><h4>Fuentes y bibliografía</h4><ul><li>Selva Almada, <i>Chicas muertas</i> (2014).</li><li><i>Avances</i> n.º 29 (UNC, 2020).</li><li>Paula Klein, <i>Crisol</i> (Paris Nanterre).</li><li>Redalyc.</li><li>argentina.gob.ar · Wikipedia · INDEC.</li></ul><p><a href="#fuentes">Ver el detalle de las fuentes</a></p></div>
+<div><h4>Créditos</h4><p>Obra original: Selva Almada. Diseño y desarrollo: Lautaro Vallejos. Mapa: Leaflet y colaboradores de OpenStreetMap. Tipografías: Playfair Display, Inter e IBM Plex Mono (Google Fonts, licencia SIL OFL).</p></div>
+<div><h4>Declaración</h4><p>Este sitio es documental y educativo, sin fines comerciales. Las imágenes son ilustrativas y no representan a las víctimas. Las conexiones marcadas como interpretativas no son hechos probados.</p></div></div>
+<details><summary>Términos y condiciones</summary><p>Este proyecto es educativo y no tiene fines comerciales. Es una reelaboración de material de estudio sobre <i>Chicas muertas</i>; los derechos de la obra pertenecen a su autora y a sus editores. El contenido se ofrece «tal cual», sin garantías, y puede contener errores o diferencias con las fuentes: se invita a contrastarlo con el libro y la bibliografía. No debe usarse para difamar, revictimizar ni presentar hipótesis como hechos. Podés compartirlo citando la fuente.</p></details>
+<details><summary>Política de privacidad</summary><p>El sitio no tiene cuentas, formularios, cookies de seguimiento ni analítica propia, y no recopila datos personales. Guarda en tu navegador (sessionStorage), solo durante la visita, tu preferencia de sonido. Para funcionar carga recursos de terceros: Google Fonts (tipografías), cdnjs (biblioteca Leaflet) y OpenStreetMap (mosaicos del mapa); esos servicios reciben tu dirección IP y datos técnicos del navegador según sus propias políticas. Si el sitio se publica en un hosting, ese proveedor puede registrar los accesos.</p></details>
+<p class="cap" style="margin-top:22px">© 2026 · Proyecto educativo · Desarrollador: Lautaro Vallejos</p></footer>
+
+<div id="pv"></div>
+<div id="mo" role="dialog" aria-modal="true"><div class="mc" id="mc"></div></div>
+
+<script src="js/app.js"></script></body></html>
